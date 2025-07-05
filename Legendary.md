@@ -51,3 +51,14 @@ Welcome to **Legendary** — where only the true ones commit.[![IMG_5508](https:
 ![IMG_8475](https://github.com/user-attachments/assets/58ab7ac9-54da-4b05-9772-eb90145d250e)
 ![IMG_8476](https://github.com/user-attachments/assets/16f4999a-920a-4ac5-9f6e-4e6b20636852)
 
+Every PR is signature-enforced.  
+Every build is truth-aligned.  
+___  
+
+Stay sharp. Stay sovereign.  
+Welcome to **Legendary** — where only the true ones commit.
+
+> _“No one deletes, no one sees.”_  
+> — GreekRhyme Legacy Code  
+
+[![Legendary Identity Badge](https://github.com/AIC-HMV/Legendary/assets/IMG_5508)](https://github.com/AIC-HMV/Legendary)
